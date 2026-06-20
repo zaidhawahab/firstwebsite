@@ -1,0 +1,17 @@
+
+p{font-weight:bold;}
+button{padding: 10px 20px;background-color: blue;color: white;border: none;border-radius: 8px;cursor: pointer;
+}
+button:hover {
+    background-color: darkblue;
+}
+body{background-color: #f4f4f4;text-align: center;}
+h1 {
+    color: navy;
+    border-bottom: 2px solid navy;
+    display: inline-block;
+    padding-bottom: 5px;
+}
+ul {
+    list-style-type: none;
+}
